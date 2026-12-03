@@ -32,3 +32,23 @@ These repositories are forks of community projects. Original authors and upstrea
 ## Creative channels
 
 [YouTube](https://www.youtube.com/@edvincruiz) · [Kick](https://kick.com/edvincruiz) · [Twitch](https://www.twitch.tv/fitfor55)
+
+---
+
+## Ingen dans på rosor 🌹
+
+*Devlog — 2026-12-03*
+
+Att bygga framtiden låter fantastiskt i teorin.
+
+I praktiken är det tre terminalfönster, fem AI-agenter, en mindre identitetskris och ett beroende som vägrar installeras.
+
+Man löser en bugg och får tre nya. Generöst ändå.
+
+Men visionen står kvar, utvecklingen fortsätter och humorn är fortfarande open source.
+
+**Status:** Under utveckling.  
+**Tålamod:** Experimental build.  
+**Ge upp:** Feature not supported.
+
+©️ Cruiz Entertainment — Creating Vibes. Setting Standards.
